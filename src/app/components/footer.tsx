@@ -84,15 +84,6 @@ export default function Footer() {
             items={deliveryItems}
             title="Forma de entrega"
           />
-          <FooterRC.Column
-            items={[
-              {
-                imageUrl: "/lets_encrypt.png",
-                label: "",
-              },
-            ]}
-            title="Site seguro"
-          />
         </FooterRC.Top>
         <FooterRC.SocialRow
           title="Siga-nos nas redes sociais"

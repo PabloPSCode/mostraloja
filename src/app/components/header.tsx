@@ -86,12 +86,13 @@ export default function Header() {
           search={search}
           setSearch={(e) => setSearch(e)}
           placeholder="Pesquise um produto"
+          //@ts-ignore
           variant="button-highlight"
         />
         {search.length >= MIN_SEARCH_LENGTH && (
           <ItemsSearchList
             searchTerm={search}
-            className="absolute bottom-[-160px] left-0"
+            className="absolute bottom-[-160px] left-0 z-50"
             items={products as never}
             onItemClick={() => setSearch("")}
           />

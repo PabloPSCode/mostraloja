@@ -32,6 +32,7 @@ export default function Home() {
       {/* Top categories */}
       <div className="w-screen bg-gray-100 dark:bg-gray-900 px-2">
         <TopMenu
+        
           menuItems={topMenuItems}
           className="w-full bg-gray-100 dark:bg-gray-900 text-background"
           itemClassName="text-sm font-semibold text-foreground hover:text-foreground"
@@ -78,8 +79,6 @@ export default function Home() {
                     installments={3}
                     installmentValue={salePrice / 3}
                     ctaLabel="Tenho interesse"
-                    shareLabel="Compartilhar"
-                    className="h-full"
                     onAddToCart={() => router.push(`/produto/${product.slug}`)}
                   />
                 );
@@ -138,8 +137,6 @@ export default function Home() {
                   installments={3}
                   installmentValue={salePrice / 3}
                   ctaLabel="Tenho interesse"
-                  shareLabel="Compartilhar"
-                  className="h-full"
                   onAddToCart={() => router.push(`/produto/${product.slug}`)}
                 />
               );
